@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapitalChecker by José Iglesias Hernández</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/surplus.png" type="image/png">
+</head>
+
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo CapitalChecker">
+    </header>
+    <main>
+        <section class="welcome">
+            <h2>Welcome!</h2>
+            <h3>Capital:</h3>
+            <p class="capital" id="capital"><span id="capital-num">0</span>€<img src="img/surplus.png" id="surplus" hidden><img src="img/deficit.png" id="deficit" hidden></p>
+        </section>
+        <h3 class="h3-products">My Products</h3>
+        <section class="products">
+            <article class="product-card">
+                <h4>Power Supply</h4>
+                <p>Price: 500€</p>
+                <label for="ps-amount">Amount: </label><input type="number" name="ps-amount" id="ps-amount" min="1">
+                <button class="sell-button" id="ps-sell-button">Sell</button>
+                <button class="purchase-button" id="ps-purchase-button">Purchase</button>
+            </article>
+            <article class="product-card">
+                <h4>Network Storage</h4>
+                <p>Price: 300€</p>
+                <label for="ns-amount">Amount: </label><input type="number" name="ns-amount" id="ns-amount" min="1">
+                <button class="sell-button" id="ns-sell-button">Sell</button>
+                <button class="purchase-button" id="ns-purchase-button">Purchase</button>
+            </article>
+            <article class="product-card">
+                <h4>Xeon Boards</h4>
+                <p>Price: 400€</p>
+                <label for="xb-amount">Amount: </label><input type="number" name="xb-amount" id="xb-amount" min="1">
+                <button class="sell-button" id="xb-sell-button">Sell</button>
+                <button class="purchase-button" id="xb-purchase-button">Purchase</button>
+            </article>
+        </section>
+        <section class="history">
+            <h3 class="h3-products">History</h3>
+            <ul id="history-ul" class="history-ul">
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        Web made by José Iglesias Hernández<a href="https://jose-iglesiaas.github.io/" target="_blank"
+            rel="noopener noreferrer"><img src="img/ico.png"></a></footer>
+    </footer>
+    <script src="app/app.js"></script>
+</body>
+
+</html>
